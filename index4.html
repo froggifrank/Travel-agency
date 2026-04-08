@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tour and travel Agency</title>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+     
+<script>
+
+$(document).ready(function(){
+
+
+
+   $(".btn").click(function(){
+     alert( $("#text").val() 
+     +" , "+ $ (" #placeName").val()
+     +" ,"+ $("#guests").val()
+     +" , "+ $ (" #arrival_date").val()
+     +" , "+ $ (" #leaving_date").val()
+     +" , "+ $ ("input[name='payment']:checked").val()
+    +" , " + ("thanks you for your booking with us")
+    );
+    
+      
+     });
+   });
+
+</script>
+
+
+
+
+
+
+
+
+<header>
+
+    <div id="menu-bar" class="fas fa-bars"></div>
+
+    <a href="#" class="logo"><span>T</span>ravel <span>A</span>gency</a>
+
+    <nav class="navbar">
+        <a href="index.html">home</a>
+        <a href="index2.html">packages</a>
+        <a href="index3.html">services</a> 
+        <a href="index4.html"  class=" active">booking</a>
+         <a href="index 6.html">travelinfo</a>
+        <a href="index5.html">about us</a>
+       
+   </nav>
+</header>
+
+<section class="booking" id="booking">
+
+<h1 class="heading">
+    <span>B</span>
+    <span>o</span>
+    <span>o</span>
+    <span>k</span>
+    <span class="space"></span>
+    <span>n</span>
+    <span>o</span>
+    <span>w</span>
+    
+</h1>
+
+
+<div class="row">
+
+    <div class="image">
+        <img src="booking2.jpg" alt="">
+    </div>
+
+<form action="">
+     <div class="inputBox">
+        <h3>Your name</h3>
+        <input type="text" id="text" value="names">
+    </div>
+    <div class="inputBox">
+        <h3>packages</h3>
+         <select name="packages" id="placeName">
+        <option value="" disabled selected>Packages</option>
+        <option value="Bagan">Bagan</option>
+        <option value="Kyite htee yoe Pagoda">Kyite htee yoe Pagoda</option>
+        <option value="Ngapali Beach">Ngapali Beach</option>
+        <option value="Innlay">Innlay Lake</option>
+        <option value="Mandalay City">Mandalay City</option>
+        <option value="Kalaw City">Kalaw City</option>
+        <option value="Putao Mountain">Putao Mountain</option>
+        <option value="Heart-shape Lake">Heart-shape Lake</option>
+        <option value="Naypyidaw">Naypyidaw</option>
+        <option value="Yangon">Yangon</option>
+        <option value="Taunggyi">Taunggyi City</option>
+        <option value="Kawtaung City">Kawtaung City</option>
+    </select>
+    </div>
+    <div class="inputBox">
+        <h3>How many</h3>
+        <input type="number" id="guests" placeholder="number of guests">
+    </div>
+    <div class="inputBox">
+        <h3>arrivals</h3>
+        <input type="date" id="arrival_date">
+    </div>
+    <div class="inputBox">
+        <h3>leaving</h3>
+        <input type="date" id="leaving_date">
+    </div>
+    <div class="inputBox">
+    <h3>payment method</h3>
+    <div class="payment-options">
+        <label class="pay-item">
+            <input type="radio" id="radio" name="payment" value="Kpay" id="pay-kpay">
+            <span>Kpay</span>
+        </label>
+        <label class="pay-item">
+            <input type="radio" id="radio" name="payment" value="AyaPay" id="pay-ayapay">
+            <span>AyaPay</span>
+        </label>
+        <label class="pay-item">
+            <input type="radio" id="radio"  name="payment" value="UABpay" id="pay-uabpay">
+            <span>UAB pay</span>
+        </label>
+    </div>
+</div>
+    <input type="button" class="btn" value="book now" >
+
+
+</form>
+<script src="script.js"></script>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="footer">
+
+     <div class="box-container">
+
+        <div class="box">
+            <h3>quick link</h3>
+            <a href="index.html">home</a>
+            <a href="index2.html">packages</a>
+            <a href="index3.html">services</a>
+            <a href="index4.html">booking</a>
+            <a href="index5.html">about us</a>
+            <a href="index 6.html">travelinfo</a>
+        </div>
+        
+        <div class="box">
+            <h3>follow us</h3>
+            <a href="#">facebook</a>
+            <a href="#">instagram</a>
+            <a href="#">you tube</a>
+            <a href="#">tiktok</a>
+            <a href="#">telegram</a>
+            
+        </div>
+        <div class="box">
+            <h3>contact us</h3>
+           <p>+959784427405,+959679065429</p>
+            <a href="#">@Travel Agency123</a>
+            <a href="#">myanmartravel.@gmail.com</a>
+        </div>
+     </div>
+
+     <h1 class="credit">Created by <span>Min Thu Kha Kyaw,Min Myat Thu,Aung Thuta Oo</span></h1>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
